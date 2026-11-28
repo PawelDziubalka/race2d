@@ -1,0 +1,5 @@
+-r requirements.txt
+stable-baselines3>=2.3
+torch>=2.2
+pytest>=8
+pillow>=10

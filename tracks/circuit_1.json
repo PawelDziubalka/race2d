@@ -1,0 +1,107 @@
+{
+  "name": "Circuit 1 (testowy)",
+  "width": 14.0,
+  "base_surface": "asphalt",
+  "control_points": [
+    [
+      0,
+      -110
+    ],
+    [
+      90,
+      -120
+    ],
+    [
+      170,
+      -80
+    ],
+    [
+      200,
+      0
+    ],
+    [
+      160,
+      80
+    ],
+    [
+      80,
+      110
+    ],
+    [
+      10,
+      70
+    ],
+    [
+      -50,
+      110
+    ],
+    [
+      -130,
+      90
+    ],
+    [
+      -170,
+      10
+    ],
+    [
+      -130,
+      -70
+    ],
+    [
+      -60,
+      -100
+    ]
+  ],
+  "runoff": [
+    {
+      "surface": "kerb",
+      "width": 1.2
+    },
+    {
+      "surface": "grass",
+      "width": 6.0
+    },
+    {
+      "surface": "gravel",
+      "width": 3.0
+    }
+  ],
+  "zones": [
+    {
+      "surface": "wet",
+      "from": 0.1,
+      "to": 0.17,
+      "lateral": [
+        -1,
+        1
+      ]
+    },
+    {
+      "surface": "ice",
+      "from": 0.33,
+      "to": 0.39,
+      "lateral": [
+        -1,
+        0.2
+      ]
+    },
+    {
+      "surface": "mud",
+      "from": 0.56,
+      "to": 0.61,
+      "lateral": [
+        -0.2,
+        1
+      ]
+    },
+    {
+      "surface": "sand",
+      "from": 0.8,
+      "to": 0.85,
+      "lateral": [
+        -1,
+        1
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "balanced": {"name": "balanced", "mass": 1200, "max_speed": 55, "acceleration": 14, "braking": 30, "handling": 2.2, "grip": 1.0, "offroad": 0.0, "color": [220, 60, 50]},
+  "rocket":   {"name": "rocket", "mass": 1000,   "max_speed": 68, "acceleration": 17, "braking": 28, "handling": 1.7, "grip": 0.9, "offroad": 0.0, "color": [240, 190, 40]},
+  "kart":     {"name": "kart", "mass": 600,     "max_speed": 44, "acceleration": 15, "braking": 34, "handling": 3.0, "grip": 1.15, "offroad": 0.1, "color": [60, 160, 230]},
+  "rally":    {"name": "rally", "mass": 1300,    "max_speed": 50, "acceleration": 13, "braking": 26, "handling": 2.4, "grip": 1.05, "offroad": 0.9, "color": [90, 200, 110]},
+  "heavy":    {"name": "heavy", "mass": 2000,    "max_speed": 48, "acceleration": 9,  "braking": 24, "handling": 1.6, "grip": 0.85, "offroad": 0.3, "color": [170, 110, 220]},
+  "drifter":  {"name": "drifter", "mass": 1100,  "max_speed": 52, "acceleration": 15, "braking": 26, "handling": 2.8, "grip": 0.75, "offroad": 0.2, "color": [235, 120, 190]}
+}

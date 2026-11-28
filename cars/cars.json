@@ -1,0 +1,5 @@
+{
+  "fast":     {"name": "fast",     "mass": 900,  "max_speed": 57.75, "acceleration": 15.4, "braking": 30, "handling": 2.0,  "grip": 0.95, "offroad": 0.0,  "color": [240, 190, 40]},
+  "standard": {"name": "standard", "mass": 1200, "max_speed": 55,    "acceleration": 14,   "braking": 30, "handling": 2.2,  "grip": 1.0,  "offroad": 0.3,  "color": [220, 60, 50]},
+  "heavy":    {"name": "heavy",    "mass": 1900, "max_speed": 52.25, "acceleration": 12.6, "braking": 30, "handling": 2.4,  "grip": 1.05, "offroad": 0.85, "color": [90, 140, 220]}
+}

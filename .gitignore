@@ -1,0 +1,17 @@
+# environments
+.venv/
+.venv-train/
+venv/
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+# IDE
+.idea/
+.vscode/
+# generated / large
+data/
+models_stare_*/
+models/*_log.jsonl
+_update.zip
+*.tmp
